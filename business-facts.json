@@ -25,70 +25,70 @@
     },
     {
       "name": "Mini Portrait Session",
-      "rate": "From $79 20-minute photoshoot",
+      "rate": "From $125 20-minute photoshoot",
       "description": "An affordable, focused portrait experience for seasonal photos, announcements and small groups.",
       "booking": "https://cal.com/hunterporter/mini-portrait-session",
       "minimum": 79
     },
     {
       "name": "Signature Photography Session",
-      "rate": "From $149 60-minute photoshoot",
+      "rate": "From $175 60-minute photoshoot",
       "description": "Relaxed portraits with room for candid moments, posed photographs and varied backdrops.",
       "booking": "https://cal.com/hunterporter/signature-portrait-session",
       "minimum": 149
     },
     {
       "name": "Premium Photography Experience",
-      "rate": "From $249 90-minute photoshoot",
+      "rate": "From $300 90-minute photoshoot",
       "description": "Extended creative time for wardrobe changes, styling, varied compositions and personalized concepts.",
       "booking": "https://cal.com/hunterporter/premium-portrait-session",
       "minimum": 249
     },
     {
       "name": "Family Photography",
-      "rate": "From $149 60-minute photoshoot",
+      "rate": "From $375 60-minute photoshoot",
       "description": "Capture meaningful family portraits, candid connections and generational memories.",
       "booking": "https://cal.com/hunterporter/family-photography",
       "minimum": 149
     },
     {
       "name": "Couples & Engagement",
-      "rate": "From $149 60-minute photoshoot",
+      "rate": "From $250 60-minute photoshoot",
       "description": "Engagements, anniversaries, proposals and relaxed portraits for two.",
       "booking": "https://cal.com/hunterporter/couples-photography",
       "minimum": 149
     },
     {
       "name": "Children’s Portraits",
-      "rate": "From $129 45-minute photoshoot",
+      "rate": "From $175 45-minute photoshoot",
       "description": "Playful, child-led portraits for birthdays, milestones and seasonal memories. Parent or guardian must attend.",
       "booking": "https://cal.com/hunterporter/childrens-portrait-photography",
       "minimum": 129
     },
     {
       "name": "Maternity",
-      "rate": "From $149 60-minute photoshoot",
+      "rate": "From $300 60-minute photoshoot",
       "description": "Thoughtfully planned portraits celebrating the anticipation of a growing family.",
       "booking": "https://cal.com/hunterporter/maternity-photography",
       "minimum": 149
     },
     {
       "name": "Senior & Graduation",
-      "rate": "From $149 60-minute photoshoot",
+      "rate": "From $300 60-minute photoshoot",
       "description": "Showcase accomplishments, interests and ambitions with cap-and-gown or personalized portraits.",
       "booking": "https://cal.com/hunterporter/senior-portrait-photography",
       "minimum": 149
     },
     {
       "name": "Pageant & Professional Headshots",
-      "rate": "From $129 45-minute photoshoot",
+      "rate": "From $150 45-minute photoshoot",
       "description": "Polished portraits for pageants, professional profiles, performers and personal portfolios.",
       "booking": "https://cal.com/hunterporter/pageant-headshots",
       "minimum": 129
     },
     {
       "name": "Individual & Lifestyle",
-      "rate": "From $149 60-minute photoshoot",
+      "rate": "From $150 60-minute photoshoot",
       "description": "Creative portraits, lifestyle imagery and milestone photography with personal style.",
       "booking": "https://cal.com/hunterporter/lifestyle-photography",
       "minimum": 149
