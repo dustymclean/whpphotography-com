@@ -4,7 +4,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
 import json,re,xml.etree.ElementTree as ET
 root=Path(__file__).resolve().parent.parent
-base='https://whpphotography.com/'
+base='https://www.whpphotography.com/'
 ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9','i':'http://www.google.com/schemas/sitemap-image/1.1'}
 tree=ET.parse(root/'sitemap.xml')
 urls=[x.text for x in tree.findall('.//s:loc',ns)]
@@ -18,7 +18,7 @@ class Links(HTMLParser):
 def path_for(u):
  x=urlsplit(u)
  if x.scheme and x.scheme not in ('http','https'):return None
- if x.netloc and x.netloc!='whpphotography.com':return None
+ if x.netloc and x.netloc not in ('whpphotography.com','www.whpphotography.com'):return None
  if not x.path:return None
  return root/(unquote(x.path).lstrip('/') or 'index.html')
 def content_file(u):return root/(unquote(urlsplit(u).path).lstrip('/') or 'index.html')

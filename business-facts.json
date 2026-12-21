@@ -3,7 +3,7 @@
   "fullName": "William Hunter Porter Photography",
   "photographer": "William Hunter Porter",
   "alternateName": "Hunter Porter",
-  "website": "https://whpphotography.com/",
+  "website": "https://www.whpphotography.com/",
   "telephone": "+1-662-209-8888",
   "email": "william@whpphotography.com",
   "serviceArea": [
@@ -20,126 +20,126 @@
       "name": "Discovery Call",
       "rate": "Free 15-minute consultation",
       "description": "Not sure where to begin? Discuss locations, style, packages and your budget.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Not%20sure%20%E2%80%94%20help%20me%20choose",
+      "booking": "https://cal.com/hunterporter/discovery-call",
       "minimum": 0
     },
     {
       "name": "Mini Portrait Session",
       "rate": "From $79 20-minute photoshoot",
       "description": "An affordable, focused portrait experience for seasonal photos, announcements and small groups.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Mini%20Portrait%20Session%20%E2%80%94%20from%20%2479",
+      "booking": "https://cal.com/hunterporter/mini-portrait-session",
       "minimum": 79
     },
     {
       "name": "Signature Photography Session",
       "rate": "From $149 60-minute photoshoot",
       "description": "Relaxed portraits with room for candid moments, posed photographs and varied backdrops.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Signature%20Photography%20Session%20%E2%80%94%20from%20%24149",
+      "booking": "https://cal.com/hunterporter/signature-portrait-session",
       "minimum": 149
     },
     {
       "name": "Premium Photography Experience",
       "rate": "From $249 90-minute photoshoot",
       "description": "Extended creative time for wardrobe changes, styling, varied compositions and personalized concepts.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Premium%20Photography%20Experience%20%E2%80%94%20from%20%24249",
+      "booking": "https://cal.com/hunterporter/premium-portrait-session",
       "minimum": 249
     },
     {
       "name": "Family Photography",
       "rate": "From $149 60-minute photoshoot",
       "description": "Capture meaningful family portraits, candid connections and generational memories.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Family%20Photography%20%E2%80%94%20from%20%24149",
+      "booking": "https://cal.com/hunterporter/family-photography",
       "minimum": 149
     },
     {
       "name": "Couples & Engagement",
       "rate": "From $149 60-minute photoshoot",
       "description": "Engagements, anniversaries, proposals and relaxed portraits for two.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Couples%20%26%20Engagement%20%E2%80%94%20from%20%24149",
+      "booking": "https://cal.com/hunterporter/couples-photography",
       "minimum": 149
     },
     {
       "name": "Children’s Portraits",
       "rate": "From $129 45-minute photoshoot",
       "description": "Playful, child-led portraits for birthdays, milestones and seasonal memories. Parent or guardian must attend.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Children's%20Portraits%20%E2%80%94%20from%20%24129",
+      "booking": "https://cal.com/hunterporter/childrens-portrait-photography",
       "minimum": 129
     },
     {
       "name": "Maternity",
       "rate": "From $149 60-minute photoshoot",
       "description": "Thoughtfully planned portraits celebrating the anticipation of a growing family.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Maternity%20%E2%80%94%20from%20%24149",
+      "booking": "https://cal.com/hunterporter/maternity-photography",
       "minimum": 149
     },
     {
       "name": "Senior & Graduation",
       "rate": "From $149 60-minute photoshoot",
       "description": "Showcase accomplishments, interests and ambitions with cap-and-gown or personalized portraits.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Senior%20%26%20Graduation%20%E2%80%94%20from%20%24149",
+      "booking": "https://cal.com/hunterporter/senior-portrait-photography",
       "minimum": 149
     },
     {
       "name": "Pageant & Professional Headshots",
       "rate": "From $129 45-minute photoshoot",
       "description": "Polished portraits for pageants, professional profiles, performers and personal portfolios.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Pageant%20%26%20Professional%20Headshots%20%E2%80%94%20from%20%24129",
+      "booking": "https://cal.com/hunterporter/pageant-headshots",
       "minimum": 129
     },
     {
       "name": "Individual & Lifestyle",
       "rate": "From $149 60-minute photoshoot",
       "description": "Creative portraits, lifestyle imagery and milestone photography with personal style.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Individual%20%26%20Lifestyle%20%E2%80%94%20from%20%24149",
+      "booking": "https://cal.com/hunterporter/lifestyle-photography",
       "minimum": 149
     },
     {
       "name": "Outdoor Adventure",
       "rate": "From $249 90-minute photoshoot",
       "description": "Natural outdoor storytelling around fishing, camping, lakeside outings and countryside adventures.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Outdoor%20Adventure%20%E2%80%94%20from%20%24249",
+      "booking": "https://cal.com/hunterporter/outdoor-adventure-photography",
       "minimum": 249
     },
     {
       "name": "Pet & Family",
       "rate": "From $149 60-minute photoshoot",
       "description": "Portraits of the animals you love, alone or alongside the family.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Pet%20%26%20Family%20%E2%80%94%20from%20%24149",
+      "booking": "https://cal.com/hunterporter/pet-and-family-photography",
       "minimum": 149
     },
     {
       "name": "Business & Personal Branding",
       "rate": "From $249 90-minute photoshoot",
       "description": "Purposeful images for your website, social media, business profile and promotional materials.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Business%20%26%20Personal%20Branding%20%E2%80%94%20from%20%24249",
+      "booking": "https://cal.com/hunterporter/business-branding-photography",
       "minimum": 249
     },
     {
       "name": "Product & Commercial",
       "rate": "Custom quote Complimentary consultation",
       "description": "Commercial and product imagery planned around your catalog, website or campaign.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Product%20%26%20Commercial%20%E2%80%94%20custom%20quote",
+      "booking": "https://cal.com/hunterporter/product-photography",
       "minimum": null
     },
     {
       "name": "Wedding & Special Event",
       "rate": "Custom quote Complimentary consultation",
       "description": "Discuss your venue, story, coverage needs and custom event photography quote.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Wedding%20%26%20Special%20Event%20%E2%80%94%20custom%20quote",
+      "booking": "https://cal.com/hunterporter/wedding-photography-consultation",
       "minimum": null
     },
     {
       "name": "Community Event",
       "rate": "Custom quote Complimentary consultation",
       "description": "Documentation for festivals, markets, fundraisers, pageants and local celebrations.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Community%20Event%20%E2%80%94%20custom%20quote",
+      "booking": "https://cal.com/hunterporter/community-event-photography",
       "minimum": null
     },
     {
       "name": "Real Estate & Property",
       "rate": "Custom quote Complimentary consultation",
       "description": "Showcase homes, cabins, commercial properties and rural acreage.",
-      "booking": "https://cal.com/hunterporter/discovery-call?experience=Real%20Estate%20%26%20Property%20%E2%80%94%20custom%20quote",
+      "booking": "https://cal.com/hunterporter/real-estate-photography",
       "minimum": null
     }
   ],

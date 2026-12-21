@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://whpphotography.com/sitemap.xml
+Sitemap: https://www.whpphotography.com/sitemap.xml
