@@ -1,0 +1,1176 @@
+{
+  "name": "WHP Photography",
+  "fullName": "William Hunter Porter Photography",
+  "photographer": "William Hunter Porter",
+  "alternateName": "Hunter Porter",
+  "website": "https://whpphotography.com/",
+  "telephone": "+1-662-209-8888",
+  "email": "william@whpphotography.com",
+  "serviceArea": [
+    "Tillatoba",
+    "Enid",
+    "Grenada",
+    "Batesville",
+    "Pope",
+    "Water Valley",
+    "Oxford"
+  ],
+  "services": [
+    {
+      "name": "Discovery Call",
+      "rate": "Free 15-minute consultation",
+      "description": "Not sure where to begin? Discuss locations, style, packages and your budget.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Not%20sure%20%E2%80%94%20help%20me%20choose",
+      "minimum": 0
+    },
+    {
+      "name": "Mini Portrait Session",
+      "rate": "From $79 20-minute photoshoot",
+      "description": "An affordable, focused portrait experience for seasonal photos, announcements and small groups.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Mini%20Portrait%20Session%20%E2%80%94%20from%20%2479",
+      "minimum": 79
+    },
+    {
+      "name": "Signature Photography Session",
+      "rate": "From $149 60-minute photoshoot",
+      "description": "Relaxed portraits with room for candid moments, posed photographs and varied backdrops.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Signature%20Photography%20Session%20%E2%80%94%20from%20%24149",
+      "minimum": 149
+    },
+    {
+      "name": "Premium Photography Experience",
+      "rate": "From $249 90-minute photoshoot",
+      "description": "Extended creative time for wardrobe changes, styling, varied compositions and personalized concepts.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Premium%20Photography%20Experience%20%E2%80%94%20from%20%24249",
+      "minimum": 249
+    },
+    {
+      "name": "Family Photography",
+      "rate": "From $149 60-minute photoshoot",
+      "description": "Capture meaningful family portraits, candid connections and generational memories.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Family%20Photography%20%E2%80%94%20from%20%24149",
+      "minimum": 149
+    },
+    {
+      "name": "Couples & Engagement",
+      "rate": "From $149 60-minute photoshoot",
+      "description": "Engagements, anniversaries, proposals and relaxed portraits for two.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Couples%20%26%20Engagement%20%E2%80%94%20from%20%24149",
+      "minimum": 149
+    },
+    {
+      "name": "Children’s Portraits",
+      "rate": "From $129 45-minute photoshoot",
+      "description": "Playful, child-led portraits for birthdays, milestones and seasonal memories. Parent or guardian must attend.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Children's%20Portraits%20%E2%80%94%20from%20%24129",
+      "minimum": 129
+    },
+    {
+      "name": "Maternity",
+      "rate": "From $149 60-minute photoshoot",
+      "description": "Thoughtfully planned portraits celebrating the anticipation of a growing family.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Maternity%20%E2%80%94%20from%20%24149",
+      "minimum": 149
+    },
+    {
+      "name": "Senior & Graduation",
+      "rate": "From $149 60-minute photoshoot",
+      "description": "Showcase accomplishments, interests and ambitions with cap-and-gown or personalized portraits.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Senior%20%26%20Graduation%20%E2%80%94%20from%20%24149",
+      "minimum": 149
+    },
+    {
+      "name": "Pageant & Professional Headshots",
+      "rate": "From $129 45-minute photoshoot",
+      "description": "Polished portraits for pageants, professional profiles, performers and personal portfolios.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Pageant%20%26%20Professional%20Headshots%20%E2%80%94%20from%20%24129",
+      "minimum": 129
+    },
+    {
+      "name": "Individual & Lifestyle",
+      "rate": "From $149 60-minute photoshoot",
+      "description": "Creative portraits, lifestyle imagery and milestone photography with personal style.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Individual%20%26%20Lifestyle%20%E2%80%94%20from%20%24149",
+      "minimum": 149
+    },
+    {
+      "name": "Outdoor Adventure",
+      "rate": "From $249 90-minute photoshoot",
+      "description": "Natural outdoor storytelling around fishing, camping, lakeside outings and countryside adventures.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Outdoor%20Adventure%20%E2%80%94%20from%20%24249",
+      "minimum": 249
+    },
+    {
+      "name": "Pet & Family",
+      "rate": "From $149 60-minute photoshoot",
+      "description": "Portraits of the animals you love, alone or alongside the family.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Pet%20%26%20Family%20%E2%80%94%20from%20%24149",
+      "minimum": 149
+    },
+    {
+      "name": "Business & Personal Branding",
+      "rate": "From $249 90-minute photoshoot",
+      "description": "Purposeful images for your website, social media, business profile and promotional materials.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Business%20%26%20Personal%20Branding%20%E2%80%94%20from%20%24249",
+      "minimum": 249
+    },
+    {
+      "name": "Product & Commercial",
+      "rate": "Custom quote Complimentary consultation",
+      "description": "Commercial and product imagery planned around your catalog, website or campaign.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Product%20%26%20Commercial%20%E2%80%94%20custom%20quote",
+      "minimum": null
+    },
+    {
+      "name": "Wedding & Special Event",
+      "rate": "Custom quote Complimentary consultation",
+      "description": "Discuss your venue, story, coverage needs and custom event photography quote.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Wedding%20%26%20Special%20Event%20%E2%80%94%20custom%20quote",
+      "minimum": null
+    },
+    {
+      "name": "Community Event",
+      "rate": "Custom quote Complimentary consultation",
+      "description": "Documentation for festivals, markets, fundraisers, pageants and local celebrations.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Community%20Event%20%E2%80%94%20custom%20quote",
+      "minimum": null
+    },
+    {
+      "name": "Real Estate & Property",
+      "rate": "Custom quote Complimentary consultation",
+      "description": "Showcase homes, cabins, commercial properties and rural acreage.",
+      "booking": "https://cal.com/hunterporter/discovery-call?experience=Real%20Estate%20%26%20Property%20%E2%80%94%20custom%20quote",
+      "minimum": null
+    }
+  ],
+  "locationIdeas": [
+    {
+      "name": "Downtown Batesville Square",
+      "area": "Batesville, MS",
+      "slug": "downtown-batesville-square-batesville-ms-photography.html",
+      "description": "Historic storefronts and sidewalk scenes for senior, couples, branding and editorial portraits.",
+      "wear": "Wear / bring: Cream, denim, black or earthy layers; coffee cups or a bouquet.",
+      "planning": "Plan ahead: Early morning or late afternoon; use public sidewalks and keep storefronts clear. Ask businesses before using their property.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Downtown%20Batesville%20Square%20Batesville%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://batesvillemainstreet.com/things-to-do/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Downtown%20Batesville%20Square%2C%20Batesville%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Downtown Pocket Park",
+      "area": "Batesville, MS",
+      "slug": "downtown-pocket-park-batesville-ms-photography.html",
+      "description": "Colorful mural backdrop across from the Eureka Theatre; especially fun for upbeat portraits.",
+      "wear": "Wear / bring: Solid colors so the mural stays the focus; birthday accessories or a small bouquet.",
+      "planning": "Plan ahead: Morning or soft evening light. Confirm event schedules and mural access.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Downtown%20Pocket%20Park%20Batesville%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://batesvillemainstreet.com/things-to-do/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Downtown%20Pocket%20Park%2C%20Batesville%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "American Legion Park",
+      "area": "Batesville, MS",
+      "slug": "american-legion-park-batesville-ms-photography.html",
+      "description": "Playground and sports settings for candid childhood milestones or casual family portraits.",
+      "wear": "Wear / bring: Casual outfits, sneakers, a sports ball or bubbles; keep props contained.",
+      "planning": "Plan ahead: Late afternoon. Avoid league games and busy play areas. Parking and facility details can be checked with the city.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=American%20Legion%20Park%20Batesville%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://batesvillems.gov/parks-recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=American%20Legion%20Park%2C%20Batesville%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Trussell Park",
+      "area": "Batesville, MS",
+      "slug": "trussell-park-batesville-ms-photography.html",
+      "description": "A paved walking trail and recreational facilities offer active family and senior portraits.",
+      "wear": "Wear / bring: Coordinated casual layers, picnic blanket, sporting items.",
+      "planning": "Plan ahead: Morning or evening. Confirm which fields are open and reserve a quiet spot away from games.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Trussell%20Park%20Batesville%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://batesvillems.gov/parks-recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Trussell%20Park%2C%20Batesville%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Patton Lane Park",
+      "area": "Batesville, MS",
+      "slug": "patton-lane-park-batesville-ms-photography.html",
+      "description": "Playground and sports court settings for energetic portraits or childhood celebrations.",
+      "wear": "Wear / bring: Colorful casual outfits, basketball or a small birthday accessory.",
+      "planning": "Plan ahead: Morning or late afternoon; check local activities and avoid blocking facilities.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Patton%20Lane%20Park%20Batesville%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://batesvillems.gov/parks-recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Patton%20Lane%20Park%2C%20Batesville%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Pope & Courtland",
+      "area": "Panola County, MS",
+      "slug": "pope-courtland-panola-county-ms-photography.html",
+      "description": "Small-town, rural and family-home portraits near the lake corridor.",
+      "wear": "Wear / bring: Denim, boots, neutral layers or a meaningful heirloom.",
+      "planning": "Plan ahead: Private farms, porches and fields require owner approval; confirm parking and a safe meeting point.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Pope%20%26%20Courtland%20Panola%20County%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Pope%20%26%20Courtland%2C%20Panola%20County%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "McCurdy Point",
+      "area": "Enid Lake, MS",
+      "slug": "mccurdy-point-enid-lake-ms-photography.html",
+      "description": "Lake views near the north end of the dam, with picnic and boating amenities.",
+      "wear": "Wear / bring: Soft earth tones; fishing rod, compact blanket or bouquet.",
+      "planning": "Plan ahead: Golden hour; stay clear of working boat ramps and docks. Recreation.gov lists accessible restroom facilities.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=McCurdy%20Point%20Enid%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/10099484",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=McCurdy%20Point%2C%20Enid%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Hickory Ridge",
+      "area": "Enid Lake, MS",
+      "slug": "hickory-ridge-enid-lake-ms-photography.html",
+      "description": "Day-use recreation on the north side of Enid Dam, a candidate for portraits with a woodland feel.",
+      "wear": "Wear / bring: Olive, tan, denim, comfortable walking shoes; compact props.",
+      "planning": "Plan ahead: Morning or late afternoon; verify trails, parking and facilities before the session.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Hickory%20Ridge%20Enid%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/10099358",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Hickory%20Ridge%2C%20Enid%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Wallace Creek",
+      "area": "Enid Lake, MS",
+      "slug": "wallace-creek-enid-lake-ms-photography.html",
+      "description": "Established campground area for relaxed outdoor family or camping-inspired photos.",
+      "wear": "Wear / bring: Natural layers, lantern-style battery light, blanket or picnic items.",
+      "planning": "Plan ahead: Late afternoon; use approved public areas, not occupied campsites; verify seasonal access.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Wallace%20Creek%20Enid%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Enid-Lake/Enid-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Wallace%20Creek%2C%20Enid%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Outlet Channel",
+      "area": "Enid Lake, MS",
+      "slug": "outlet-channel-enid-lake-ms-photography.html",
+      "description": "Below-dam fishing and picnic area with an accessible fishing pier and restrooms.",
+      "wear": "Wear / bring: Fishing rods, hats, neutral casual outfits; family adventure concepts.",
+      "planning": "Plan ahead: Morning or golden hour; stay away from restricted water infrastructure and keep clear of anglers.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Outlet%20Channel%20Enid%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/10098560",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Outlet%20Channel%2C%20Enid%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Riverview",
+      "area": "Enid Lake, MS",
+      "slug": "riverview-enid-lake-ms-photography.html",
+      "description": "Below-dam day-use surroundings, suitable for casual outdoor storytelling.",
+      "wear": "Wear / bring: Denim, flannel or cream; fishing-themed props or a picnic blanket.",
+      "planning": "Plan ahead: Check safe public access, water conditions and the best meeting spot.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Riverview%20Enid%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/10099489",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Riverview%2C%20Enid%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Persimmon Hill",
+      "area": "Enid Lake, MS",
+      "slug": "persimmon-hill-enid-lake-ms-photography.html",
+      "description": "Family-oriented campground setting for relaxed portraits and camping stories.",
+      "wear": "Wear / bring: Soft complementary colors, picnic blanket, a favorite family activity.",
+      "planning": "Plan ahead: Morning or late afternoon. Confirm day-use access, facility availability and camping reservations separately.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Persimmon%20Hill%20Enid%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Enid-Lake/Enid-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Persimmon%20Hill%2C%20Enid%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Plum Point",
+      "area": "Enid Lake, MS",
+      "slug": "plum-point-enid-lake-ms-photography.html",
+      "description": "Smaller campground candidate for quiet, simple lakeside and outdoor portraits.",
+      "wear": "Wear / bring: Muted tones, boots, an easy-to-carry blanket.",
+      "planning": "Plan ahead: Best in soft light; confirm road condition, open areas and restrooms before travel.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Plum%20Point%20Enid%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Enid-Lake/Enid-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Plum%20Point%2C%20Enid%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Chickasaw Hill",
+      "area": "Enid Lake, MS",
+      "slug": "chickasaw-hill-enid-lake-ms-photography.html",
+      "description": "Wooded lakeshore recreation area with an established campground and day-use setting.",
+      "wear": "Wear / bring: Earth tones, jeans, picnic items; family or pet portraits by arrangement.",
+      "planning": "Plan ahead: Late-afternoon light; check site access, water levels, campground rules and fees.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Chickasaw%20Hill%20Enid%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.recreation.gov/camping/campgrounds/10119467",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Chickasaw%20Hill%2C%20Enid%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Bynum Creek",
+      "area": "Enid Lake, MS",
+      "slug": "bynum-creek-enid-lake-ms-photography.html",
+      "description": "Primitive campground candidate for an understated outdoor story.",
+      "wear": "Wear / bring: Practical layers, boots, minimal gear.",
+      "planning": "Plan ahead: Morning when conditions allow. Limited infrastructure; confirm road, restrooms and safe walking access.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Bynum%20Creek%20Enid%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Enid-Lake/Enid-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Bynum%20Creek%2C%20Enid%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Prophet Bridge",
+      "area": "Enid Lake, MS",
+      "slug": "prophet-bridge-enid-lake-ms-photography.html",
+      "description": "Primitive recreation stop for rural outdoor portraits by arrangement.",
+      "wear": "Wear / bring: Denim, flannel, boots and compact props.",
+      "planning": "Plan ahead: Scout ahead for access and footing; never photograph on active roads or restricted structures.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Prophet%20Bridge%20Enid%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Enid-Lake/Enid-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Prophet%20Bridge%2C%20Enid%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Water Valley Landing",
+      "area": "Enid Lake, MS",
+      "slug": "water-valley-landing-enid-lake-ms-photography.html",
+      "description": "Established campground near the Water Valley side of the lake, suited to relaxed outdoor sessions.",
+      "wear": "Wear / bring: Light neutrals, fishing gear or picnic blanket.",
+      "planning": "Plan ahead: Golden hour; confirm open day-use areas and facilities.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Water%20Valley%20Landing%20Enid%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Enid-Lake/Enid-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Water%20Valley%20Landing%2C%20Enid%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Point Pleasant",
+      "area": "Enid Lake, MS",
+      "slug": "point-pleasant-enid-lake-ms-photography.html",
+      "description": "Primitive campground option for clients who want a quieter outdoors-oriented backdrop.",
+      "wear": "Wear / bring: Casual earth tones, good shoes and a small blanket.",
+      "planning": "Plan ahead: Scout access, parking, walking surfaces and available facilities before booking.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Point%20Pleasant%20Enid%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Enid-Lake/Enid-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Point%20Pleasant%2C%20Enid%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Long Branch",
+      "area": "Enid Lake, MS",
+      "slug": "long-branch-enid-lake-ms-photography.html",
+      "description": "Smaller campground recreation setting with a rustic character.",
+      "wear": "Wear / bring: Denim, boots, earthy layers; compact camping-themed props.",
+      "planning": "Plan ahead: Soft morning or late-day light; check access, facilities and any fees.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Long%20Branch%20Enid%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Enid-Lake/Enid-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Long%20Branch%2C%20Enid%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Ford’s Well",
+      "area": "Enid Lake, MS",
+      "slug": "ford-s-well-enid-lake-ms-photography.html",
+      "description": "Campground and broader recreation area for outdoors-inspired portraits.",
+      "wear": "Wear / bring: Country casual outfits, hats, practical shoes; meaningful outdoor accessories.",
+      "planning": "Plan ahead: Confirm the specific public area, trail suitability and park rules.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Ford%E2%80%99s%20Well%20Enid%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Enid-Lake/Enid-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Ford%E2%80%99s%20Well%2C%20Enid%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "North Abutment / dam-side area",
+      "area": "Enid Lake, MS",
+      "slug": "north-abutment-dam-side-area-enid-lake-ms-photography.html",
+      "description": "Previously shortlisted dam-side concept; exact approved public meeting spot needs confirmation.",
+      "wear": "Wear / bring: Wind-resistant layers and simple handheld props.",
+      "planning": "Plan ahead: Scouting required; only designated public viewpoints, never restricted dam infrastructure.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=North%20Abutment%20%2F%20dam-side%20area%20Enid%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Enid-Lake/Enid-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=North%20Abutment%20%2F%20dam-side%20area%2C%20Enid%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Main Street",
+      "area": "Water Valley, MS",
+      "slug": "main-street-water-valley-ms-photography.html",
+      "description": "Historic commercial architecture and local downtown character for lifestyle, seniors and couples.",
+      "wear": "Wear / bring: Denim, smart casual or timeless formal outfits; a coffee or bouquet.",
+      "planning": "Plan ahead: Early morning or quieter late afternoon; seek permission at private storefronts.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Main%20Street%20Water%20Valley%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.watervalleychamber.com/visit-water-valley",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Main%20Street%2C%20Water%20Valley%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Railroad Park Pavilion",
+      "area": "Water Valley, MS",
+      "slug": "railroad-park-pavilion-water-valley-ms-photography.html",
+      "description": "City clock, pavilion and downtown setting near Main Street for classic portraits.",
+      "wear": "Wear / bring: Cream, navy, linen or a small bouquet; avoid interfering with memorial areas.",
+      "planning": "Plan ahead: Quieter periods outside scheduled markets and events; confirm pavilion use.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Railroad%20Park%20Pavilion%20Water%20Valley%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://watervalleyms.gov/railroad-park",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Railroad%20Park%20Pavilion%2C%20Water%20Valley%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "City Park & Gazebo",
+      "area": "Water Valley, MS",
+      "slug": "city-park-gazebo-water-valley-ms-photography.html",
+      "description": "Restored gazebo and playground make a welcoming family or milestone portrait option.",
+      "wear": "Wear / bring: Coordinated soft colors, bubbles or a compact blanket.",
+      "planning": "Plan ahead: Late afternoon; confirm event and facility availability with the city.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=City%20Park%20%26%20Gazebo%20Water%20Valley%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.watervalleychamber.com/visit-water-valley",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=City%20Park%20%26%20Gazebo%2C%20Water%20Valley%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Downtown Grenada Square",
+      "area": "Grenada, MS",
+      "slug": "downtown-grenada-square-grenada-ms-photography.html",
+      "description": "Historic streetscapes for editorial portraits, seniors, couples and small business branding.",
+      "wear": "Wear / bring: Classic denim, smart tailoring or a statement outfit.",
+      "planning": "Plan ahead: Early morning or late afternoon; confirm public sidewalk access and permission at private buildings.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Downtown%20Grenada%20Square%20Grenada%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Downtown%20Grenada%20Square%2C%20Grenada%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Lee Tartt Nature Preserve",
+      "area": "Grenada, MS",
+      "slug": "lee-tartt-nature-preserve-grenada-ms-photography.html",
+      "description": "Protected bottomland forest and oxbow lake habitat near downtown, suited to thoughtful nature portraits.",
+      "wear": "Wear / bring: Earth tones, sturdy shoes, insect protection; minimal props.",
+      "planning": "Plan ahead: Check trail conditions and stewardship permission for paid photography; stay on designated paths.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Lee%20Tartt%20Nature%20Preserve%20Grenada%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.friends-of-cs.org/leetarttnaturepreserve",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Lee%20Tartt%20Nature%20Preserve%2C%20Grenada%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Visitor Center Overlook",
+      "area": "Grenada Lake, MS",
+      "slug": "visitor-center-overlook-grenada-lake-ms-photography.html",
+      "description": "Panoramic lake overlook for portraits emphasizing wide views.",
+      "wear": "Wear / bring: Jewel tones or warm neutrals; wind-resistant outfits.",
+      "planning": "Plan ahead: Golden hour only if the site is open; verify access hours and approved viewpoints.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Visitor%20Center%20Overlook%20Grenada%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Grenada-Lake/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Visitor%20Center%20Overlook%2C%20Grenada%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Dam Area Central",
+      "area": "Grenada Lake, MS",
+      "slug": "dam-area-central-grenada-lake-ms-photography.html",
+      "description": "Developed day-use recreation area with play and fitness facilities, including an accessible playground.",
+      "wear": "Wear / bring: Casual outfits, bubbles or simple sports items.",
+      "planning": "Plan ahead: Check busy periods, public areas, shelter reservation needs and fees.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Dam%20Area%20Central%20Grenada%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Grenada-Lake/Grenada-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Dam%20Area%20Central%2C%20Grenada%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "South Outlet Channel",
+      "area": "Grenada Lake, MS",
+      "slug": "south-outlet-channel-grenada-lake-ms-photography.html",
+      "description": "Shaded picnic surroundings for family time, fishing themes and candid stories.",
+      "wear": "Wear / bring: Natural colors, fishing rod or compact picnic setup.",
+      "planning": "Plan ahead: Avoid water hazards and restricted areas; confirm available shelters and access.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=South%20Outlet%20Channel%20Grenada%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Grenada-Lake/Grenada-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=South%20Outlet%20Channel%2C%20Grenada%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Old Fort Day-Use Area",
+      "area": "Grenada Lake, MS",
+      "slug": "old-fort-day-use-area-grenada-lake-ms-photography.html",
+      "description": "Recreation area with a playground, suitable for childhood and family portraits.",
+      "wear": "Wear / bring: Playful casual colors, small toys or bubbles.",
+      "planning": "Plan ahead: Late afternoon; check public access and don't disrupt other visitors.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Old%20Fort%20Day-Use%20Area%20Grenada%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Grenada-Lake/Grenada-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Old%20Fort%20Day-Use%20Area%2C%20Grenada%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Cape Retreat Day-Use Area",
+      "area": "Grenada Lake, MS",
+      "slug": "cape-retreat-day-use-area-grenada-lake-ms-photography.html",
+      "description": "Designated beach-area backdrop for lakeside silhouettes and summer-inspired portraits.",
+      "wear": "Wear / bring: Light neutral layers, sandals where safe, towel or blanket.",
+      "planning": "Plan ahead: Confirm beach operation, lake levels, fees and permitted activities.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Cape%20Retreat%20Day-Use%20Area%20Grenada%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Grenada-Lake/Grenada-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Cape%20Retreat%20Day-Use%20Area%2C%20Grenada%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Grenada Landing / Main Beach",
+      "area": "Grenada Lake, MS",
+      "slug": "grenada-landing-main-beach-grenada-lake-ms-photography.html",
+      "description": "Lake recreation setting for relaxed family and couple portraits near designated public beach areas.",
+      "wear": "Wear / bring: Cream, pale blue, linen; bring water and a towel.",
+      "planning": "Plan ahead: Check seasonal access, fees and waterfront safety; no water entry required.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Grenada%20Landing%20%2F%20Main%20Beach%20Grenada%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Grenada-Lake/Grenada-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Grenada%20Landing%20%2F%20Main%20Beach%2C%20Grenada%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Oak Grove Day-Use Area",
+      "area": "Grenada Lake, MS",
+      "slug": "oak-grove-day-use-area-grenada-lake-ms-photography.html",
+      "description": "Designated beach recreation option for relaxed waterfront portraits.",
+      "wear": "Wear / bring: Earth tones or light complementary outfits; simple props.",
+      "planning": "Plan ahead: Scout access, beach conditions, fees and nearby facilities.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Oak%20Grove%20Day-Use%20Area%20Grenada%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Grenada-Lake/Grenada-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Oak%20Grove%20Day-Use%20Area%2C%20Grenada%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Willow Run Day-Use Area",
+      "area": "Grenada Lake, MS",
+      "slug": "willow-run-day-use-area-grenada-lake-ms-photography.html",
+      "description": "Designated beach recreation area for families seeking water and natural surroundings.",
+      "wear": "Wear / bring: Coordinated casual colors, sun protection, blanket.",
+      "planning": "Plan ahead: Confirm operating conditions and safe shoreline access.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Willow%20Run%20Day-Use%20Area%20Grenada%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Grenada-Lake/Grenada-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Willow%20Run%20Day-Use%20Area%2C%20Grenada%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Hugh White State Park",
+      "area": "Grenada, MS",
+      "slug": "hugh-white-state-park-grenada-ms-photography.html",
+      "description": "State park on Grenada Lake with nature and picnic facilities for outdoor portrait concepts.",
+      "wear": "Wear / bring: Comfortable footwear, earth tones, camping or picnic accessories.",
+      "planning": "Plan ahead: Verify hours, entrance fees, reservations and permission for the intended session.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Hugh%20White%20State%20Park%20Grenada%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mdwfp.com/parks-destinations/park/hugh-white-state-park",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Hugh%20White%20State%20Park%2C%20Grenada%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Round Top Overlook",
+      "area": "Grenada Lake, MS",
+      "slug": "round-top-overlook-grenada-lake-ms-photography.html",
+      "description": "Grenada Landing overlook and picnic shelter area for scenic portraits and family gatherings.",
+      "wear": "Wear / bring: Rust, cream or navy; a small bouquet or blanket.",
+      "planning": "Plan ahead: Verify overlook access, shelter availability and fees; avoid steep edges.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Round%20Top%20Overlook%20Grenada%20Lake%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.mvk.usace.army.mil/Missions/Recreation/Grenada-Lake/Grenada-Lake-Recreation/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Round%20Top%20Overlook%2C%20Grenada%20Lake%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Oxford Square",
+      "area": "Oxford, MS",
+      "slug": "oxford-square-oxford-ms-photography.html",
+      "description": "Historic shopfronts and courthouse-square streetscapes for editorial, graduation and branding portraits.",
+      "wear": "Wear / bring: Smart casual, formal wardrobe or school colors.",
+      "planning": "Plan ahead: Morning before crowds or quieter late afternoon; keep sidewalks and entrances clear.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Oxford%20Square%20Oxford%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://visitoxfordms.com/what-to-do/the-square/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Oxford%20Square%2C%20Oxford%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Lamar Park",
+      "area": "Oxford, MS",
+      "slug": "lamar-park-oxford-ms-photography.html",
+      "description": "Arboretum with quiet walking trails, garden features and a lake. Consider a small low-impact portrait session only after permission.",
+      "wear": "Wear / bring: Soft natural tones; no large setup or outside equipment.",
+      "planning": "Plan ahead: City restricts organized events and outside equipment; confirm paid photography suitability first.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Lamar%20Park%20Oxford%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://www.oxfordms.net/lamar-park",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Lamar%20Park%2C%20Oxford%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Rowan Oak",
+      "area": "Oxford, MS",
+      "slug": "rowan-oak-oxford-ms-photography.html",
+      "description": "Historic grounds for timeless portraits, subject to university photography policies.",
+      "wear": "Wear / bring: Classic and understated wardrobe; no loose litter-generating props.",
+      "planning": "Plan ahead: Check current photography rates, hours and permission; advertising/commercial work has restrictions; no drone photography.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Rowan%20Oak%20Oxford%2C%20MS%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://rowanoak.com/visit/hours-admission/",
+          "label": "Official location information"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Rowan%20Oak%2C%20Oxford%2C%20MS%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    },
+    {
+      "name": "Your private home, farm, garden or business",
+      "area": "Tillatoba, Oakland, or North Mississippi",
+      "slug": "your-private-home-farm-garden-or-business-tillatoba-oakland-or-north-mississippi-photography.html",
+      "description": "A meaningful place you already love; porch portraits, holiday sessions, family fishing on approved private property, or business branding.",
+      "wear": "Wear / bring: Choose items that tell your story: blanket, flowers, family heirloom, tools of your trade.",
+      "planning": "Plan ahead: Owner approval required. Agree on parking, walking distance, restrooms, accessibility, weather backup and any travel charges before the session.",
+      "links": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Your%20private%20home%2C%20farm%2C%20garden%20or%20business%20Tillatoba%2C%20Oakland%2C%20or%20North%20Mississippi%20USA",
+          "label": "Map & preview Street View"
+        },
+        {
+          "url": "https://cal.com/hunterporter/discovery-call?shoot-location-date=Your%20private%20home%2C%20farm%2C%20garden%20or%20business%2C%20Tillatoba%2C%20Oakland%2C%20or%20North%20Mississippi%20%E2%80%94%20date%20flexible",
+          "label": "Inquire about this location"
+        }
+      ],
+      "approved_for_indexing": false,
+      "original_photo": "",
+      "original_photo_alt": "",
+      "unique_local_notes": ""
+    }
+  ]
+}
