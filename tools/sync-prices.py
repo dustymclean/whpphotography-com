@@ -44,7 +44,7 @@ for f in list(root.glob('*.html'))+[root/'llms.txt',root/'llms-full.txt']:
         t=re.sub(r'(\*\*'+re.escape(n)+r'\*\* — From )\$[\d,]+',lambda m:m[1]+usd(r),t)
     if f.name in one:t=re.sub(r'From \$[\d,]+(?= \d+-minute photoshoot)',lambda m:'From '+usd(rate[one[f.name]]),t)
     b=rate['Business & Personal Branding']
-    t=re.sub(r'(Business branding:</strong> from )\$[\d,]+',lambda m:m[1]+usd(b),t)
+    t=re.sub(r'(Business branding:</strong> from )\$\d[\d,]*\d,?',lambda m:m[1]+usd(b)+',',t)
     t=re.sub(r'(branding session for your website and social media starts at )\$[\d,]+',lambda m:m[1]+usd(b),t)
     t=re.sub(r'(full sessions from )\$[\d,]+',lambda m:m[1]+usd(min(rate['Signature Photography Session'],rate['Individual & Lifestyle'])),t)
     t=re.sub(r'"priceRange": "\$[\d,]+ and up"',f'"priceRange": "{usd(low)} and up"',t)
