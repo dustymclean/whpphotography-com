@@ -20,3 +20,6 @@ A responsive, original photo-led website draft for whpphotography.com. Open inde
 
 ## Zoho deployment
 Zoho Sites draft: William Hunter Porter Photography, site ID 952140596. The original editor URL returned HTTP 403 to the cloud browser. The currently connected Sites MCP is read-only; enable create/update page, update theme/template, upload assets, domain and publish actions to transfer this design.
+
+## Prices
+`tools/prices.json` holds each service's starting price. Keep it equal to the price on cal.com/hunterporter/<slug>, then run `python3 tools/sync-prices.py` and `python3 tools/validate-seo.py`.
